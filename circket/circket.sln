@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.34601.136
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "circket", "circket\circket.csproj", "{1A343994-63B2-4D82-A15C-7F9B790B8691}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A343994-63B2-4D82-A15C-7F9B790B8691}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A343994-63B2-4D82-A15C-7F9B790B8691}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A343994-63B2-4D82-A15C-7F9B790B8691}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A343994-63B2-4D82-A15C-7F9B790B8691}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6D89A3D2-7B17-4981-A055-C3CB1216CEB7}
+	EndGlobalSection
+EndGlobal

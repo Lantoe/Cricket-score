@@ -1,0 +1,14 @@
+C:\Users\lmargey653\OneDrive - C2k\Year 13 SSD\circket\circket\bin\Debug\circket.exe.config
+C:\Users\lmargey653\OneDrive - C2k\Year 13 SSD\circket\circket\bin\Debug\circket.exe
+C:\Users\lmargey653\OneDrive - C2k\Year 13 SSD\circket\circket\bin\Debug\circket.pdb
+C:\Users\lmargey653\OneDrive - C2k\Year 13 SSD\circket\circket\obj\Debug\circket.csproj.AssemblyReference.cache
+C:\Users\lmargey653\OneDrive - C2k\Year 13 SSD\circket\circket\obj\Debug\circket.csproj.CoreCompileInputs.cache
+C:\Users\lmargey653\OneDrive - C2k\Year 13 SSD\circket\circket\obj\Debug\circket.exe
+C:\Users\lmargey653\OneDrive - C2k\Year 13 SSD\circket\circket\obj\Debug\circket.pdb
+C:\Users\Lando\OneDrive - C2k\Year 13 SSD\circket\circket\bin\Debug\circket.exe.config
+C:\Users\Lando\OneDrive - C2k\Year 13 SSD\circket\circket\bin\Debug\circket.exe
+C:\Users\Lando\OneDrive - C2k\Year 13 SSD\circket\circket\bin\Debug\circket.pdb
+C:\Users\Lando\OneDrive - C2k\Year 13 SSD\circket\circket\obj\Debug\circket.csproj.AssemblyReference.cache
+C:\Users\Lando\OneDrive - C2k\Year 13 SSD\circket\circket\obj\Debug\circket.csproj.CoreCompileInputs.cache
+C:\Users\Lando\OneDrive - C2k\Year 13 SSD\circket\circket\obj\Debug\circket.exe
+C:\Users\Lando\OneDrive - C2k\Year 13 SSD\circket\circket\obj\Debug\circket.pdb
